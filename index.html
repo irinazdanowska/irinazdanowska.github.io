@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Irina Zdanowska – Artist, Architect, Novelist</title>
+<meta name="description" content="Irina Zdanowska (Ирина Здановска), artist, architect and novelist based in Warsaw: Internal Landscapes, ink drawings and paintings, novels and exhibitions. In English, French, Polish and Russian.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#efefed;--paper:#f9f9f8;--ink:#1b1b1a;--soft:#66645f;--line:#dcdbd7;--acc:#8a2b1f}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:70px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Jost,"Century Gothic",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.05;margin:0 0 .5em}
+h2{font-size:clamp(34px,4.6vw,52px)}
+a{color:inherit;text-decoration-color:var(--acc);text-underline-offset:3px}
+.band{padding:clamp(44px,6vw,90px) max(5vw,16px)}
+.in{max-width:1200px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav .in{display:flex;gap:6px 26px;align-items:center;padding:14px max(5vw,16px)}
+nav b{font:600 22px "Cormorant Garamond",Georgia,serif;margin-right:auto}
+nav a{text-decoration:none;color:var(--soft);white-space:nowrap}
+nav a:hover,nav a:focus-visible{color:var(--ink)}
+@media(max-width:600px){nav .in{overflow-x:auto;gap:20px;scrollbar-width:none}nav b{display:none}nav a{flex:none}}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(48px,7vw,88px);margin-bottom:.15em}
+.role{font-size:15px;letter-spacing:.22em;text-transform:uppercase;color:var(--soft);margin:0 0 1.8em}
+.quote{font:italic 500 clamp(22px,2.4vw,28px)/1.35 "Cormorant Garamond",Georgia,serif;border-left:2px solid var(--acc);padding-left:20px;margin:0 0 1.4em}
+.hero p{max-width:34em}
+.feat{aspect-ratio:4/5;background:var(--paper);box-shadow:0 1px 0 var(--line),0 24px 50px -28px rgba(0,0,0,.3);padding:clamp(14px,2vw,26px);display:grid}
+.feat .ph{border:1px solid var(--line)}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}.feat{order:-1;max-width:420px;width:100%;justify-self:center}}
+.ph{display:grid;place-items:center;background:repeating-linear-gradient(135deg,#ecebe8 0 10px,#f2f1ef 10px 20px);color:var(--soft);font-size:14px;text-align:center;padding:12px}
+.ph:has(img){background:var(--paper)}
+.ph img{width:100%;height:100%;object-fit:contain;display:block}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:clamp(18px,2.4vw,32px)}
+.gal figure{margin:0;cursor:zoom-in}
+.gal .frame{aspect-ratio:4/5;background:var(--paper);padding:12px;box-shadow:0 1px 0 var(--line),0 14px 30px -22px rgba(0,0,0,.35);display:grid;transition:transform .2s}
+.gal figure:hover .frame{transform:translateY(-3px)}
+.gal figcaption{margin-top:10px;font-size:15px;color:var(--soft)}
+.gal figcaption b{display:block;color:var(--ink);font:500 20px "Cormorant Garamond",Georgia,serif}
+.filt{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 26px}
+.filt button{font:inherit;font-size:15px;min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--soft);cursor:pointer}
+.filt button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.paper{background:var(--paper);border-block:1px solid var(--line)}
+.books{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:28px}
+.book{border-top:2px solid var(--ink);padding-top:14px}
+.book h3{font-size:28px;margin:0 0 .2em}
+.book p{margin:0;color:var(--soft)}
+.c2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 64px}
+@media(max-width:820px){.c2{grid-template-columns:minmax(0,1fr)}}
+.ex{list-style:none;padding:0;margin:0}
+.ex li{display:grid;grid-template-columns:4em minmax(0,1fr);gap:14px;padding:10px 0;border-bottom:1px solid var(--line)}
+.ex .y{color:var(--acc);font-weight:500}
+h3.sm{font:500 13px Jost,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--soft);margin:2em 0 .6em}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:1.2em}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border:1.5px solid var(--ink);text-decoration:none;font-weight:500;letter-spacing:.04em}
+.btn.f{background:var(--ink);color:var(--bg)}
+dialog{border:0;padding:0;background:transparent;max-width:min(94vw,1100px);max-height:94vh}
+dialog::backdrop{background:rgba(20,19,18,.88)}
+dialog img{max-width:100%;max-height:82vh;display:block;margin:0 auto}
+dialog p{color:#eee;text-align:center;margin:10px 0 0;font-size:15px}
+dialog button{position:fixed;top:14px;right:18px;font:28px/1 Jost,sans-serif;background:none;border:0;color:#fff;cursor:pointer;min-width:44px;min-height:44px}
+.pb{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:28px 48px;align-items:start;padding:28px 0;border-top:2px solid var(--ink)}
+.pb .covers{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pb .covers img{width:100%;aspect-ratio:2/3;object-fit:cover;display:block;box-shadow:0 14px 30px -18px rgba(0,0,0,.4);cursor:zoom-in}
+.pb h3{font-size:clamp(30px,3.4vw,40px);margin:0 0 .1em}
+.pb .en{font:italic 500 22px "Cormorant Garamond",Georgia,serif;color:var(--soft);margin:0 0 .8em}
+.pb .meta{color:var(--acc);margin:0 0 1em}
+.pb blockquote{margin:0 0 1em;padding-left:16px;border-left:2px solid var(--line)}
+.pb blockquote p{margin:0 0 .4em}
+@media(max-width:720px){.pb{grid-template-columns:minmax(0,1fr)}.pb .covers{max-width:360px}}
+footer{padding:22px max(5vw,16px);font-size:14px;color:var(--soft);border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+
+<style>
+.lang{display:flex;gap:2px;border:1px solid var(--line);border-radius:999px;padding:3px;margin-left:8px;flex:none}
+.lang button{font:500 13px Jost,sans-serif;letter-spacing:.06em;min-width:38px;min-height:32px;border:0;border-radius:999px;background:transparent;color:var(--soft);cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.lang button:hover{color:var(--ink)}.lang button[aria-pressed=true]:hover{color:var(--bg)}
+@media(max-width:600px){nav .in{gap:16px}.lang{position:sticky;right:0;background:var(--bg)}}
+</style>
+<nav><div class="in"><b data-t="name">Irina Zdanowska</b><a href="#works" data-t="nWorks"></a><a href="#writing" data-t="nWriting"></a><a href="#about" data-t="nAbout"></a><a href="#exhibitions" data-t="nEx"></a><a href="#contact" data-t="nContact"></a>
+<div class="lang" role="group" aria-label="Language"><button type="button" data-l="en">EN</button><button type="button" data-l="fr">FR</button><button type="button" data-l="pl">PL</button><button type="button" data-l="ru">RU</button></div></div></nav>
+
+<header class="hero band"><div class="in">
+  <div>
+    <h1 data-t="name">Irina Zdanowska</h1>
+    <p data-t="name2" style="font:italic 500 26px 'Cormorant Garamond',Georgia,serif;color:var(--soft);margin:0 0 .8em"></p>
+    <p class="role" data-t="role"></p>
+    <p class="quote" data-t="quote"></p>
+    <p data-t="intro"></p>
+    <div class="btns"><a class="btn f" href="#works" data-t="view"></a><a class="btn" href="https://www.saatchiart.com/irinazdanowska">Saatchi Art</a></div>
+  </div>
+  <div class="feat" id="feat"></div>
+</div></header>
+
+<section id="works" class="band paper"><div class="in">
+  <h2 data-t="nWorks"></h2>
+  <div class="filt" role="group" aria-label="Filter works" id="filt"></div>
+  <div class="gal" id="gal"></div>
+  <div class="btns" style="justify-content:center;margin-top:32px"><button type="button" class="btn" id="more" style="background:transparent;color:var(--ink);font:inherit;cursor:pointer"></button></div>
+</div></section>
+
+<section id="writing" class="band"><div class="in">
+  <h2 data-t="nWriting"></h2>
+  <p style="max-width:40em;color:var(--soft);margin:0 0 28px" data-t="wIntro"></p>
+  <h3 class="sm" style="margin-top:0" data-t="books"></h3>
+  <div id="pbooks"></div>
+  <h3 class="sm" data-t="chaykaH"></h3>
+  <div class="books" id="books"></div>
+</div></section>
+
+<section id="about" class="band paper"><div class="in c2">
+  <div><h2 data-t="nAbout"></h2><p data-t="a1"></p><p data-t="a2"></p><p data-t="a3"></p></div>
+  <div>
+    <h3 class="sm" style="margin-top:.4em" data-t="edu"></h3>
+    <ul class="ex"><li><span class="y">1985</span><span data-t="edu1"></span></li><li><span class="y">1976</span><span data-t="edu2"></span></li></ul>
+  </div>
+</div></section>
+
+<section id="exhibitions" class="band"><div class="in c2">
+  <div><h2 data-t="nEx"></h2><h3 class="sm" data-t="solo"></h3><ul class="ex" id="solo"></ul></div>
+  <div><h3 class="sm" style="margin-top:clamp(0px,5vw,74px)" data-t="group"></h3><ul class="ex" id="group"></ul></div>
+</div></section>
+
+<section id="contact" class="band paper"><div class="in">
+  <h2 data-t="nContact"></h2>
+  <p style="max-width:40em" data-t="contact"></p>
+  <div class="btns"><a class="btn f" href="https://www.saatchiart.com/irinazdanowska">Saatchi Art</a><a class="btn" href="https://www.instagram.com/irinazdanowska/">Instagram</a></div>
+</div></section>
+<footer><div class="in" data-t="foot"></div></footer>
+
+<dialog id="dlg"><button type="button" aria-label="Close" onclick="this.parentNode.close()">×</button><img alt=""><p></p></dialog>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const T={
+en:{more:'Show more',name:'Irina Zdanowska',name2:'Ирина Здановска',title:'Irina Zdanowska – Artist, Architect, Novelist',nWorks:'Works',nWriting:'Writing',nAbout:'About',nEx:'Exhibitions',nContact:'Contact',
+role:'Artist · Architect · Novelist',quote:'Internal Landscapes',
+intro:'Born in Moscow and based in Warsaw, Irina Zdanowska trained as an architect before devoting herself to drawing, painting and writing. Her Indian ink drawings form a continuous river of days, shaped by outer and inner impressions. In their black monochrome, the world appears as in a dream, where darkness becomes a form of light.',
+view:'View the works',all:'All',untitled:'Untitled',
+cat:{ink:['Ink drawings','Ink drawing'],col:['Colour works','Colour work'],cov:['Magazine covers','Magazine cover'],cyc:['The Cyclist series','Calendar drawing'],gra:['Graphic works','Graphic work'],scu:['Sculptures','Sculpture'],pho:['Photographs','Photograph']},
+wIntro:'Alongside her visual work, Irina Zdanowska writes prose in Russian. Her novels, independently published with her own cover art, and her prose in the literary magazine <i>Chayka</i> move between memory, family history, travel and dream, much as her drawings do.',
+books:'Books',chaykaH:'Prose in <i>Chayka</i>',chayka:'Chayka (online literary magazine)',debut:'debut',
+a1:'Irina Zdanowska was born in Moscow in 1952. She graduated from the Institute of Architecture in Moscow in 1976 and settled in Poland, where she received her professional artist licence in Warsaw in 1985.',
+a2:'Since the mid-1980s she has exhibited in Poland, France, Germany, Russia, the United States and the United Kingdom. Her drawings, mostly in Indian ink on paper, are part of a lifelong series she calls <i>Internal Landscapes</i>: images drawn from thought and imagination rather than from observation.',
+a3:'She lives and works in Warsaw.',edu:'Education',edu1:'Professional artist licence, Warsaw',edu2:'Institute of Architecture, Moscow',
+solo:'Solo exhibitions',group:'Selected group exhibitions',
+contact:'For acquisitions, exhibitions and publishing enquiries, please get in touch through Saatchi Art or Instagram.',
+foot:'© Irina Zdanowska. All works reproduced with the artist’s permission.',front:'front cover',back:'back cover'},
+fr:{more:'Voir plus',name:'Irina Zdanowska',name2:'Ирина Здановска',title:'Irina Zdanowska – Artiste, architecte, romancière',nWorks:'Œuvres',nWriting:'Écrits',nAbout:'Biographie',nEx:'Expositions',nContact:'Contact',
+role:'Artiste · Architecte · Romancière',quote:'Paysages intérieurs',
+intro:'Née à Moscou et installée à Varsovie, Irina Zdanowska a suivi une formation d’architecte avant de se consacrer au dessin, à la peinture et à l’écriture. Ses dessins à l’encre de Chine forment un fleuve ininterrompu de jours, nourri d’impressions extérieures et intérieures. Dans leur monochromie noire, le monde apparaît comme en rêve, où l’obscurité devient une forme de lumière.',
+view:'Voir les œuvres',all:'Tout',untitled:'Sans titre',
+cat:{ink:['Dessins à l’encre','Dessin à l’encre'],col:['Œuvres en couleur','Œuvre en couleur'],cov:['Couvertures de revue','Couverture de revue'],cyc:['Série « Le Cycliste »','Dessin pour un calendrier'],gra:['Œuvres graphiques','Œuvre graphique'],scu:['Sculptures','Sculpture'],pho:['Photographies','Photographie']},
+wIntro:'Parallèlement à son œuvre plastique, Irina Zdanowska écrit en russe. Ses romans, publiés en auto-édition avec des couvertures de sa main, et ses textes parus dans la revue littéraire <i>Chayka</i> circulent, comme ses dessins, entre mémoire, histoire familiale, voyage et rêve.',
+books:'Livres',chaykaH:'Textes parus dans <i>Chayka</i>',chayka:'Chayka (revue littéraire en ligne)',debut:'premier texte publié',
+a1:'Irina Zdanowska est née à Moscou en 1952. Diplômée de l’Institut d’architecture de Moscou en 1976, elle s’installe en Pologne, où elle obtient sa licence d’artiste professionnelle à Varsovie en 1985.',
+a2:'Depuis le milieu des années 1980, elle expose en Pologne, en France, en Allemagne, en Russie, aux États-Unis et au Royaume-Uni. Ses dessins, le plus souvent à l’encre de Chine sur papier, forment une série de toute une vie qu’elle appelle <i>Paysages intérieurs</i> : des images nées de la pensée et de l’imagination plutôt que de l’observation.',
+a3:'Elle vit et travaille à Varsovie.',edu:'Formation',edu1:'Licence d’artiste professionnelle, Varsovie',edu2:'Institut d’architecture de Moscou',
+solo:'Expositions personnelles',group:'Expositions collectives (sélection)',
+contact:'Pour toute acquisition, exposition ou proposition d’édition, contactez-la via Saatchi Art ou Instagram.',
+foot:'© Irina Zdanowska. Œuvres reproduites avec l’autorisation de l’artiste.',front:'couverture',back:'quatrième de couverture'},
+pl:{more:'Pokaż więcej',name:'Irina Zdanowska',name2:'Ирина Здановска',title:'Irina Zdanowska – artystka, architektka, pisarka',nWorks:'Prace',nWriting:'Literatura',nAbout:'O artystce',nEx:'Wystawy',nContact:'Kontakt',
+role:'Artystka · Architektka · Pisarka',quote:'Wewnętrzne pejzaże',
+intro:'Urodzona w Moskwie, mieszkająca w Warszawie Irina Zdanowska z wykształcenia jest architektką, a swoje życie poświęciła rysunkowi, malarstwu i pisaniu. Jej rysunki tuszem tworzą nieprzerwaną rzekę dni, kształtowaną przez wrażenia zewnętrzne i wewnętrzne. W ich czarnej monochromii świat jawi się jak we śnie, w którym ciemność staje się formą światła.',
+view:'Zobacz prace',all:'Wszystkie',untitled:'Bez tytułu',
+cat:{ink:['Rysunki tuszem','Rysunek tuszem'],col:['Prace barwne','Praca barwna'],cov:['Okładki czasopism','Okładka czasopisma'],cyc:['Cykl „Rowerzysta”','Rysunek do kalendarza'],gra:['Grafika','Grafika'],scu:['Rzeźby','Rzeźba'],pho:['Fotografie','Fotografia']},
+wIntro:'Obok twórczości plastycznej Irina Zdanowska pisze prozę po rosyjsku. Jej powieści, wydane własnym nakładem z okładkami jej autorstwa, oraz teksty publikowane w czasopiśmie literackim <i>Chayka</i> krążą — podobnie jak jej rysunki — między pamięcią, historią rodzinną, podróżą i snem.',
+books:'Książki',chaykaH:'Proza w czasopiśmie <i>Chayka</i>',chayka:'Chayka (internetowe czasopismo literackie)',debut:'debiut',
+a1:'Irina Zdanowska urodziła się w Moskwie w 1952 roku. W 1976 roku ukończyła Moskiewski Instytut Architektury i zamieszkała w Polsce, gdzie w 1985 roku uzyskała w Warszawie uprawnienia artysty plastyka.',
+a2:'Od połowy lat 80. wystawia w Polsce, Francji, Niemczech, Rosji, Stanach Zjednoczonych i Wielkiej Brytanii. Jej rysunki, najczęściej tuszem na papierze, składają się na cykl tworzony przez całe życie, który nazywa <i>Wewnętrznymi pejzażami</i>: obrazy rodzące się z myśli i wyobraźni, a nie z obserwacji.',
+a3:'Mieszka i tworzy w Warszawie.',edu:'Wykształcenie',edu1:'Uprawnienia artysty plastyka, Warszawa',edu2:'Moskiewski Instytut Architektury',
+solo:'Wystawy indywidualne',group:'Wybrane wystawy zbiorowe',
+contact:'W sprawie zakupu prac, wystaw lub publikacji prosimy o kontakt przez Saatchi Art lub Instagram.',
+foot:'© Irina Zdanowska. Prace reprodukowane za zgodą artystki.',front:'okładka',back:'tylna okładka'},
+ru:{more:'Показать ещё',name:'Ирина Здановска',name2:'Irina Zdanowska',title:'Ирина Здановска – художница, архитектор, писательница',nWorks:'Работы',nWriting:'Литература',nAbout:'О художнице',nEx:'Выставки',nContact:'Контакты',
+role:'Художница · Архитектор · Писательница',quote:'Внутренние пейзажи',
+intro:'Ирина Здановска родилась в Москве и живёт в Варшаве. Архитектор по образованию, она посвятила себя рисунку, живописи и литературе. Её рисунки тушью — бесконечная река дней, сотканная из внешних и внутренних впечатлений. В их чёрной монохромии мир предстаёт как во сне, где темнота становится светом.',
+view:'Смотреть работы',all:'Все',untitled:'Без названия',
+cat:{ink:['Рисунки тушью','Рисунок тушью'],col:['Цветные работы','Цветная работа'],cov:['Обложки журналов','Обложка журнала'],cyc:['Серия «Велосипедист»','Рисунок для календаря'],gra:['Графика','Графика'],scu:['Скульптуры','Скульптура'],pho:['Фотографии','Фотография']},
+wIntro:'Наряду с изобразительным искусством Ирина Здановска пишет прозу на русском языке. Её книги, изданные самостоятельно с обложками автора, и рассказы в литературном журнале «Чайка», как и её рисунки, движутся между памятью, семейной историей, путешествием и сном.',
+books:'Книги',chaykaH:'Проза в журнале «Чайка»',chayka:'«Чайка» (интернет-журнал)',debut:'дебют',
+a1:'Ирина Здановска родилась в Москве в 1952 году. В 1976 году окончила Московский архитектурный институт и переехала в Польшу, где в 1985 году получила в Варшаве статус профессионального художника.',
+a2:'С середины 1980-х годов выставляется в Польше, Франции, Германии, России, США и Великобритании. Её рисунки, чаще всего тушью на бумаге, складываются в цикл длиною в жизнь, который она называет <i>«Внутренние пейзажи»</i>: образы, рождённые мыслью и воображением, а не наблюдением.',
+a3:'Живёт и работает в Варшаве.',edu:'Образование',edu1:'Статус профессионального художника, Варшава',edu2:'Московский архитектурный институт',
+solo:'Персональные выставки',group:'Избранные групповые выставки',
+contact:'По вопросам приобретения работ, выставок и публикаций пишите через Saatchi Art или Instagram.',
+foot:'© Ирина Здановска. Работы воспроизводятся с разрешения автора.',front:'обложка',back:'задняя обложка'}};
+
+const works=[["001.jpg", "", "", "", "ink", ""], ["002.jpg", "", "", "", "col", ""], ["003.jpg", "", "", "", "ink", ""], ["004.jpg", "", "", "", "col", ""], ["005.jpg", "", "", "", "col", ""], ["006.jpg", "", "", "", "ink", ""], ["007.jpg", "", "", "", "col", ""], ["008.jpg", "", "", "", "col", ""], ["009.jpg", "", "", "", "ink", ""], ["010.jpg", "", "", "", "col", ""], ["011.jpg", "thinker", "", "", "ink", ""], ["012.jpg", "", "", "", "ink", ""], ["013.jpg", "", "", "", "col", ""], ["014.jpg", "", "", "", "ink", ""], ["015.jpg", "", "", "", "ink", ""], ["016.jpg", "", "", "", "ink", ""], ["017.jpg", "", "", "", "ink", ""], ["018.jpg", "", "", "", "ink", ""], ["019.jpg", "", "", "", "col", ""], ["020.jpg", "", "", "", "ink", ""], ["021.jpg", "", "", "", "pho", ""], ["022.jpg", "", "", "", "pho", ""], ["023.jpg", "", "", "", "pho", ""], ["024.jpg", "", "", "", "ink", ""], ["025.jpg", "", "", "", "col", ""], ["026.jpg", "", "", "", "ink", ""], ["027.jpg", "", "", "", "ink", ""], ["028.jpg", "", "", "", "col", ""], ["029.jpg", "", "", "", "ink", ""], ["030.jpg", "", "", "", "ink", ""], ["031.jpg", "", "", "", "col", ""], ["032.jpg", "", "", "", "ink", ""], ["033.jpg", "", "", "", "ink", ""], ["034.jpg", "", "", "", "col", ""], ["035.jpg", "", "", "", "ink", ""], ["036.jpg", "", "", "", "ink", ""], ["037.jpg", "", "", "", "col", ""], ["038.jpg", "", "", "", "ink", ""], ["039.jpg", "", "", "", "ink", ""], ["040.jpg", "", "", "", "col", ""], ["041.jpg", "", "", "", "ink", ""], ["042.jpg", "", "", "", "ink", ""], ["043.jpg", "", "", "", "col", ""], ["044.jpg", "", "", "", "ink", ""], ["045.jpg", "", "", "", "ink", ""], ["046.jpg", "", "", "", "col", ""], ["047.jpg", "", "", "", "ink", ""], ["048.jpg", "", "", "", "ink", ""], ["049.jpg", "", "", "", "col", ""], ["050.jpg", "", "", "", "ink", ""], ["051.jpg", "", "", "", "col", ""], ["052.jpg", "", "", "", "col", ""], ["053.jpg", "", "", "", "ink", ""], ["054.jpg", "", "", "", "ink", ""], ["055.jpg", "", "", "", "col", ""], ["056.jpg", "", "", "", "ink", ""], ["057.jpg", "", "", "", "ink", ""], ["058.jpg", "", "", "", "col", ""], ["059.jpg", "", "", "", "ink", ""], ["060.jpg", "", "", "", "ink", ""], ["061.jpg", "", "", "", "col", ""], ["062.jpg", "", "", "", "ink", ""], ["063.jpg", "", "", "", "ink", ""], ["064.jpg", "", "", "", "col", ""], ["065.jpg", "", "", "", "ink", ""], ["066.jpg", "", "", "", "ink", ""], ["067.jpg", "warsaw", "", "1989", "col", ""], ["068.jpg", "", "", "2004", "scu", "wood"], ["069.jpg", "", "", "", "ink", ""], ["070.jpg", "", "", "", "col", ""], ["071.jpg", "", "", "", "ink", ""], ["072.jpg", "", "", "", "ink", ""], ["073.jpg", "", "", "", "col", ""], ["074.jpg", "", "", "", "ink", ""], ["075.jpg", "", "", "", "ink", ""], ["076.jpg", "", "", "", "col", ""], ["077.jpg", "", "", "", "ink", ""], ["078.jpg", "", "", "", "ink", ""], ["079.jpg", "", "", "", "col", ""], ["080.jpg", "", "", "", "ink", ""], ["081.jpg", "", "", "", "ink", ""], ["082.jpg", "", "", "", "col", ""], ["083.jpg", "", "", "", "ink", ""], ["084.jpg", "", "", "", "ink", ""], ["085.jpg", "", "", "", "col", ""], ["086.jpg", "", "", "", "ink", ""], ["087.jpg", "", "", "", "ink", ""], ["088.jpg", "", "", "", "col", ""], ["089.jpg", "", "", "", "ink", ""], ["090.jpg", "", "", "", "ink", ""], ["091.jpg", "", "", "", "ink", ""], ["092.jpg", "", "", "", "ink", ""], ["093.jpg", "", "", "", "ink", ""], ["094.jpg", "", "", "", "ink", ""], ["095.jpg", "boheme", "", "2022", "ink", ""], ["096.jpg", "", "", "", "ink", ""], ["097.jpg", "", "", "", "col", ""], ["098.jpg", "", "", "", "ink", ""], ["099.jpg", "", "", "", "ink", ""], ["100.jpg", "", "", "", "col", ""], ["101.jpg", "", "", "", "ink", ""], ["102.jpg", "", "", "", "ink", ""], ["103.jpg", "", "", "", "col", ""], ["104.jpg", "champ", "", "2022", "ink", ""], ["105.jpg", "", "", "", "ink", ""], ["106.jpg", "", "", "1987", "col", "oil"], ["107.jpg", "", "", "", "ink", ""], ["108.jpg", "", "", "", "ink", ""], ["109.jpg", "", "", "", "col", ""], ["110.jpg", "black", "", "2022", "ink", ""], ["111.jpg", "", "", "", "ink", ""], ["112.jpg", "", "", "", "col", ""], ["113.jpg", "", "", "", "ink", ""], ["114.jpg", "", "", "", "ink", ""], ["115.jpg", "", "", "", "col", ""], ["116.jpg", "", "", "", "ink", ""], ["117.jpg", "", "", "", "ink", ""], ["118.jpg", "", "", "", "col", ""], ["119.jpg", "", "", "", "ink", ""], ["120.jpg", "", "", "", "ink", ""], ["121.jpg", "", "", "", "col", ""], ["122.jpg", "", "", "", "ink", ""], ["123.jpg", "", "", "", "ink", ""], ["124.jpg", "", "", "", "col", ""], ["125.jpg", "", "", "", "ink", ""], ["126.jpg", "", "", "", "gra", ""], ["127.jpg", "", "", "", "col", ""], ["128.jpg", "", "", "", "ink", ""], ["129.jpg", "", "", "", "ink", ""], ["130.jpg", "", "", "2021", "col", ""], ["131.jpg", "", "", "", "ink", ""], ["132.jpg", "", "", "", "ink", ""], ["133.jpg", "", "", "2021", "col", ""], ["134.jpg", "", "", "", "ink", ""], ["135.jpg", "", "", "", "ink", ""], ["136.jpg", "", "", "", "col", ""], ["137.jpg", "", "", "", "ink", ""], ["138.jpg", "lovers", "", "2021", "ink", ""], ["139.jpg", "", "", "", "col", ""], ["140.jpg", "", "", "", "ink", ""], ["141.jpg", "", "", "", "ink", ""], ["142.jpg", "", "", "", "gra", ""], ["143.jpg", "", "", "", "ink", ""], ["144.jpg", "cyc", "11", "2020–2021", "cyc", ""], ["145.jpg", "", "", "", "col", ""], ["146.jpg", "luther", "", "", "ink", ""], ["147.jpg", "cyc", "10", "2020–2021", "cyc", ""], ["148.jpg", "", "", "", "col", ""], ["149.jpg", "", "", "", "ink", ""], ["150.jpg", "cyc", "9", "2020–2021", "cyc", ""], ["151.jpg", "cover", "back", "1988", "cov", ""], ["152.jpg", "", "", "", "ink", ""], ["153.jpg", "cyc", "8", "2020–2021", "cyc", ""], ["154.jpg", "", "", "2004", "scu", "wood"], ["155.jpg", "", "", "", "ink", ""], ["156.jpg", "cyc", "7", "2020–2021", "cyc", ""], ["157.jpg", "", "", "2004", "scu", "wood"], ["158.jpg", "grand", "", "", "ink", ""], ["159.jpg", "cyc", "6", "2020–2021", "cyc", ""], ["160.jpg", "", "", "", "col", ""], ["161.jpg", "us", "", "", "ink", ""], ["162.jpg", "sketch", "", "1988", "cyc", ""], ["163.jpg", "cover", "back", "1988", "cov", ""], ["164.jpg", "", "", "", "ink", ""], ["165.jpg", "cyc", "5", "2020–2021", "cyc", ""], ["166.jpg", "cover", "back", "1988", "cov", ""], ["167.jpg", "", "", "", "ink", ""], ["168.jpg", "cyc", "4", "2020–2021", "cyc", ""], ["169.jpg", "", "", "1987", "col", "oil"], ["170.jpg", "", "", "", "ink", ""], ["171.jpg", "cyc", "3", "2020–2021", "cyc", ""], ["172.jpg", "sketch", "", "late80", "ink", ""], ["173.jpg", "", "", "", "ink", ""], ["174.jpg", "cyc", "2", "2020–2021", "cyc", ""], ["175.jpg", "cover", "front", "1988", "cov", ""], ["176.jpg", "", "", "", "ink", ""], ["177.jpg", "cyc", "1", "2020–2021", "cyc", ""], ["178.jpg", "scul", "8", "2009", "scu", ""], ["179.jpg", "", "", "", "ink", ""], ["180.jpg", "cyc", "0", "2020–2021", "cyc", ""], ["181.jpg", "scul", "7", "2009", "scu", ""], ["182.jpg", "", "", "", "ink", ""], ["183.jpg", "", "", "", "gra", ""], ["184.jpg", "", "", "", "ink", ""], ["185.jpg", "", "", "", "col", ""], ["186.jpg", "scul", "6", "2009", "scu", ""], ["187.jpg", "", "", "", "ink", ""], ["188.jpg", "travel", "", "1987", "col", "oil"], ["189.jpg", "scul", "5", "2009", "scu", ""], ["190.jpg", "", "", "", "ink", ""], ["191.jpg", "cover", "back", "1988", "cov", ""], ["192.jpg", "scul", "4", "2009", "scu", ""], ["193.jpg", "", "", "", "ink", ""], ["194.jpg", "", "", "2020", "ink", ""], ["195.jpg", "scul", "3", "2009", "scu", ""], ["196.jpg", "", "", "", "ink", ""], ["197.jpg", "", "", "1987", "col", "oil"], ["198.jpg", "", "", "", "ink", ""], ["199.jpg", "chinese", "", "2020", "ink", ""], ["200.jpg", "scul", "1", "2009", "scu", ""], ["201.jpg", "", "", "", "ink", ""], ["202.jpg", "", "", "", "col", ""], ["203.jpg", "", "", "", "ink", ""], ["204.jpg", "ice", "", "", "col", ""], ["205.jpg", "", "", "2020", "ink", ""], ["206.jpg", "", "", "", "col", ""], ["207.jpg", "illusions", "", "", "ink", ""], ["208.jpg", "relax", "", "", "ink", ""], ["209.jpg", "", "", "", "col", ""], ["210.jpg", "", "", "", "ink", ""], ["211.jpg", "", "", "", "ink", ""], ["212.jpg", "", "", "", "ink", ""], ["213.jpg", "dream", "", "", "col", ""], ["214.jpg", "dancer", "", "", "col", ""], ["215.jpg", "saint", "", "", "ink", ""], ["216.jpg", "lonely", "", "", "ink", ""], ["217.jpg", "amelie", "", "", "ink", ""], ["218.jpg", "cover", "front", "1988", "cov", ""], ["219.jpg", "cover", "back", "1988", "cov", ""], ["220.jpg", "trinity", "", "", "col", ""], ["221.jpg", "mj", "", "2009", "col", ""], ["222.jpg", "circus", "", "2020", "gra", ""], ["223.jpg", "uncert", "", "2020", "gra", ""], ["224.jpg", "circles", "", "2020", "gra", ""], ["225.jpg", "cry", "", "2020", "gra", ""], ["226.jpg", "", "", "", "ink", ""], ["227.jpg", "cover", "back", "1988", "cov", ""], ["228.jpg", "cover", "front", "1988", "cov", ""], ["229.jpg", "", "", "", "col", ""], ["230.jpg", "", "", "", "col", ""], ["231.jpg", "", "", "", "ink", ""], ["232.jpg", "", "", "", "col", ""], ["233.jpg", "", "", "", "col", ""], ["234.jpg", "", "", "", "col", ""], ["235.jpg", "", "", "1987", "ink", ""], ["236.jpg", "", "", "", "ink", ""], ["237.jpg", "", "", "", "ink", ""], ["238.jpg", "", "", "", "col", ""], ["239.jpg", "", "", "", "col", ""], ["240.jpg", "", "", "", "col", ""], ["241.jpg", "", "", "", "ink", ""], ["242.jpg", "", "", "", "ink", ""], ["243.jpg", "", "", "", "ink", ""], ["244.jpg", "", "", "", "ink", ""], ["245.jpg", "", "", "", "ink", ""], ["246.jpg", "", "", "", "ink", ""], ["247.jpg", "", "", "", "ink", ""], ["248.jpg", "", "", "", "ink", ""], ["249.jpg", "", "", "", "ink", ""], ["250.jpg", "", "", "", "ink", ""], ["251.jpg", "", "", "", "ink", ""], ["252.jpg", "", "", "", "ink", ""], ["253.jpg", "", "", "", "ink", ""], ["254.jpg", "", "", "", "ink", ""], ["255.jpg", "", "", "", "ink", ""], ["256.jpg", "", "", "", "ink", ""], ["257.jpg", "", "", "", "ink", ""], ["258.jpg", "", "", "", "ink", ""], ["259.jpg", "", "", "", "ink", ""], ["260.jpg", "", "", "", "ink", ""], ["261.jpg", "", "", "", "ink", ""], ["262.jpg", "", "", "", "ink", ""], ["263.jpg", "", "", "", "ink", ""], ["264.jpg", "", "", "", "ink", ""], ["265.jpg", "", "", "", "ink", ""], ["266.jpg", "", "", "", "ink", ""], ["267.jpg", "", "", "", "ink", ""], ["268.jpg", "", "", "", "ink", ""], ["269.jpg", "", "", "", "ink", ""], ["270.jpg", "", "", "", "ink", ""], ["271.jpg", "", "", "", "ink", ""], ["272.jpg", "", "", "", "ink", ""], ["273.jpg", "", "", "", "ink", ""], ["274.jpg", "", "", "", "ink", ""], ["275.jpg", "", "", "", "ink", ""], ["276.jpg", "", "", "", "ink", ""], ["277.jpg", "", "", "", "ink", ""], ["278.jpg", "", "", "", "ink", ""], ["279.jpg", "colours", "", "", "col", ""], ["280.jpg", "", "", "", "ink", ""], ["281.jpg", "", "", "", "ink", ""], ["282.jpg", "", "", "", "ink", ""], ["283.jpg", "", "", "", "ink", ""], ["284.jpg", "", "", "", "ink", ""], ["285.jpg", "", "", "", "ink", ""], ["286.jpg", "", "", "", "ink", ""], ["287.jpg", "", "", "", "ink", ""], ["288.jpg", "", "", "", "ink", ""], ["289.jpg", "", "", "", "ink", ""], ["290.jpg", "lost", "", "", "ink", ""], ["291.jpg", "", "", "", "ink", ""], ["292.jpg", "", "", "", "ink", ""], ["293.jpg", "", "", "", "ink", ""], ["294.jpg", "", "", "", "ink", ""], ["295.jpg", "", "", "", "ink", ""], ["296.jpg", "", "", "", "ink", ""], ["297.jpg", "", "", "", "ink", ""], ["298.jpg", "", "", "", "ink", ""], ["299.jpg", "", "", "", "ink", ""], ["300.jpg", "", "", "", "ink", ""], ["301.jpg", "golden", "", "", "ink", ""], ["302.jpg", "", "", "", "ink", ""], ["303.jpg", "", "", "", "ink", ""], ["304.jpg", "", "", "", "ink", ""], ["305.jpg", "", "", "", "ink", ""], ["306.jpg", "", "", "", "ink", ""], ["307.jpg", "", "", "", "ink", ""], ["308.jpg", "", "", "", "ink", ""], ["309.jpg", "", "", "", "ink", ""], ["310.jpg", "", "", "", "col", ""]];
+const TT={
+warsaw:['Warsaw','Varsovie','Warszawa','Варшава'],boheme:['La Bohème','La Bohème','Cyganeria','Богема'],champ:['Champollion, 200 Years','Champollion, 200 ans','Champollion, 200 lat','Шампольон, 200 лет'],black:['Black Square','Carré noir','Czarny kwadrat','Чёрный квадрат'],lovers:['Lovers','Les Amants','Kochankowie','Влюблённые'],luther:['Luther','Luther','Luter','Лютер'],grand:['My Grandmother','Ma grand-mère','Moja babcia','Моя бабушка'],us:['Us','Nous','My','Мы'],sketch:['Sketch','Esquisse','Szkic','Эскиз'],travel:['Travelling in Time','Voyage dans le temps','Podróż w czasie','Путешествие во времени'],chinese:['The Chinese Philosopher','Le Philosophe chinois','Chiński filozof','Китайский философ'],ice:['Ice Skating','Patinage','Na łyżwach','На катке'],illusions:['Illusions','Illusions','Iluzje','Иллюзии'],relax:['Time to Relax','Le temps de se détendre','Czas na odpoczynek','Время отдохнуть'],dream:['Dream','Rêve','Sen','Сон'],dancer:['The Dancer','La Danseuse','Tancerka','Танцовщица'],saint:['Already a Saint','Déjà saint','Już święty','Уже святой'],lonely:['Loneliness','Solitude','Samotność','Одиночество'],amelie:['Amélie','Amélie','Amélie','Амели'],trinity:['The Trinity','La Trinité','Trójca','Троица'],mj:['Michael Jackson','Michael Jackson','Michael Jackson','Майкл Джексон'],circus:['Home Circus','Cirque domestique','Domowy cyrk','Домашний цирк'],uncert:['Uncertainty','Incertitude','Niepewność','Неопределённость'],circles:['Turning in Circles','Tourner en rond','W kółko','Хождение по кругу'],cry:['The Cry','Le Cri','Krzyk','Крик'],colours:['Some Colours','Quelques couleurs','Trochę kolorów','Немного цвета'],thinker:['The Thinker','Le Penseur','Myśliciel','Мыслитель'],lost:['A Lost Day','Un jour perdu','Stracony dzień','Потерянный день'],golden:['Golden Parts','Parties dorées','Złote części','Золотые части']};
+const LI={en:0,fr:1,pl:2,ru:3};
+const MON=[['January','February','March','April','May','June','July','August','September','October','November','December'],['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'],['styczeń','luty','marzec','kwiecień','maj','czerwiec','lipiec','sierpień','wrzesień','październik','listopad','grudzień'],['январь','февраль','март','апрель','май','июнь','июль','август','сентябрь','октябрь','ноябрь','декабрь']];
+const CYC=['The Cyclist Travelling Around the Months: ','Le Cycliste au fil des mois : ','Rowerzysta w podróży przez miesiące: ','Велосипедист, путешествующий по месяцам: '];
+const COV=[['Cover for Literatura magazine','front','back'],['Couverture pour la revue Literatura','recto','verso'],['Okładka czasopisma „Literatura”','przód','tył'],['Обложка журнала «Literatura»','лицевая сторона','оборот']];
+const SCU=['Sculpture','Sculpture','Rzeźba','Скульптура'];
+const TECH={oil:['Oil','Huile','Olej','Масло'],wood:['Wood','Bois','Drewno','Дерево']};
+const L80=['late 1980s','fin des années 1980','koniec lat 80.','конец 1980-х'];
+const title=w=>{const i=LI[L],k=w[1],a=w[2];if(!k)return T[L].untitled;if(k==='cyc')return CYC[i]+MON[i][+a];if(k==='cover')return COV[i][0]+' ('+COV[i][a==='front'?1:2]+')';if(k==='scul')return SCU[i]+' '+a;return TT[k][i]};
+const meta=w=>{const i=LI[L],y=w[3],c=w[4],t=w[5];return [T[L].cat[c][1],t?TECH[t][i]:'',y==='late80'?L80[i]:y].filter(Boolean).join(' · ')};
+
+
+const pbooks=[
+{img:'uroboros',ru:'Большой Уроборос',
+ tr:{en:'The Great Ouroboros',fr:'Le Grand Ouroboros',pl:'Wielki Uroboros'},
+ meta:{en:'Novella in three parts · Forthcoming 2027 · Independently published · Cover by the author',fr:'Récit en trois parties · Parution en 2027 · Auto-édition · Couverture de l’autrice',pl:'Mikropowieść w trzech częściach · Ukaże się w 2027 roku · Wydanie własne · Okładka autorki',ru:'Повесть в трёх частях · Выйдет в 2027 году · Самостоятельное издание · Обложка автора'},
+ blurb:'Персонажи выходят из книг. Автор остается внутри. Время сбивается, пространство меняет правила, а вымысел требует свободы. Но выйти из текста еще не значит оказаться в действительности. «Большой Уроборос» — повесть-мираж в трех частях.',
+ btr:{en:'Characters step out of books. The author stays inside. Time falters, space changes its rules, and fiction demands its freedom. But stepping out of the text does not yet mean arriving in reality. <i>The Great Ouroboros</i> is a mirage-novella in three parts.',
+  fr:'Les personnages sortent des livres. L’autrice reste à l’intérieur. Le temps se dérègle, l’espace change ses règles, et la fiction réclame sa liberté. Mais sortir du texte ne signifie pas encore se retrouver dans la réalité. <i>Le Grand Ouroboros</i> est un récit-mirage en trois parties.',
+  pl:'Postaci wychodzą z książek. Autorka zostaje w środku. Czas się rozregulowuje, przestrzeń zmienia reguły, a fikcja domaga się wolności. Ale wyjść z tekstu nie znaczy jeszcze znaleźć się w rzeczywistości. <i>Wielki Uroboros</i> to mikropowieść-miraż w trzech częściach.'}},
+{img:'dom',ru:'Дом на Музейной улице',
+ tr:{en:'The House on Museum Street',fr:'La Maison de la rue du Musée',pl:'Dom przy ulicy Muzealnej'},
+ meta:{en:'Novel · Independently published · Cover and illustrations by the author',fr:'Roman · Auto-édition · Couverture et illustrations de l’autrice',pl:'Powieść · Wydanie własne · Okładka i ilustracje autorki',ru:'Роман · Самостоятельное издание · Обложка и иллюстрации автора'},
+ blurb:'Это философско-аллегорическая проза с утопическим началом и феерическим финалом, в которой повседневность постепенно соскальзывает в невозможное, а вымышленное оказывается точнее и беспощаднее реального. Меткий голос Бабы Нюры, вплетенный в ткань саги, звучит как последняя правда — тихая, но неоспоримая.',
+ btr:{en:'A philosophical and allegorical novel with a utopian beginning and an enchanting finale, in which everyday life slowly slips into the impossible, and the imagined proves sharper and more merciless than the real. The keen voice of Baba Nyura, woven through the saga, rings out like a final truth: quiet, but beyond dispute.',
+  fr:'Une prose philosophique et allégorique, au début utopique et au final féerique, où le quotidien glisse peu à peu dans l’impossible et où l’imaginaire se révèle plus juste et plus impitoyable que le réel. La voix perçante de Baba Nioura, tissée dans la trame de la saga, sonne comme une ultime vérité : discrète, mais irréfutable.',
+  pl:'To filozoficzno-alegoryczna proza z utopijnym początkiem i baśniowym finałem, w której codzienność stopniowo osuwa się w niemożliwe, a zmyślenie okazuje się trafniejsze i bezlitośniejsze od rzeczywistości. Celny głos Baby Niury, wpleciony w tkankę sagi, brzmi jak ostateczna prawda — cicha, lecz niepodważalna.'}}];
+
+const chayka=[
+{ru:'Призрачная справедливость',y:'2018',u:'https://www.chayka.org/node/9421',tr:{en:'Ghostly Justice',fr:'Justice fantôme',pl:'Iluzoryczna sprawiedliwość'},
+ d:{en:'A schoolgirl, Lika, is teased by her classmates over her grandfather’s surname and asks her grandmother what it means to be Jewish: a story of identity and belonging in a Soviet school.',
+ fr:'Une écolière, Lika, moquée par ses camarades à cause du nom de famille de son grand-père, demande à sa grand-mère ce que signifie être juif : un récit sur l’identité et l’appartenance dans une école soviétique.',
+ pl:'Uczennica Lika, wyśmiewana przez kolegów z powodu nazwiska dziadka, pyta babcię, co to znaczy być Żydówką — opowieść o tożsamości i przynależności w sowieckiej szkole.',
+ ru:'Школьницу Лику дразнят одноклассники из-за фамилии деда, и она спрашивает бабушку, что значит быть еврейкой. Рассказ об идентичности и принадлежности в советской школе.'}},
+{ru:'Братья',y:'2018',u:'https://www.chayka.org/node/8970',tr:{en:'Brothers',fr:'Frères',pl:'Bracia'},
+ d:{en:'After a last phone call from his brother Innokenty, Illarion learns of a hidden family, and of an unexpected link to his own first love, and quietly takes on the care of a child.',
+ fr:'Après un dernier appel de son frère Innokenti, Illarion découvre une famille cachée, et un lien inattendu avec son premier amour, et prend discrètement un enfant sous sa garde.',
+ pl:'Po ostatniej rozmowie z bratem Innokientijem Iłłarion odkrywa jego ukrytą rodzinę i nieoczekiwany związek z własną pierwszą miłością, po czym po cichu bierze na siebie opiekę nad dzieckiem.',
+ ru:'После последнего звонка брата Иннокентия Илларион узнаёт о его тайной семье и о неожиданной связи со своей первой любовью — и молча берёт на себя заботу о ребёнке.'}},
+{ru:'Гоша',y:'2018',u:'https://www.chayka.org/node/8639',tr:{en:'Gosha',fr:'Gocha',pl:'Gosza'},
+ d:{en:'A Moscow childhood in the house on the hill beside the Bolshoi Theatre, beginning in the autumn of 1957, told through Gosha, his grandmother Berta and the memories of his friend Arina.',
+ fr:'Une enfance moscovite dans la maison sur la butte, à côté du Bolchoï, à partir de l’automne 1957, racontée à travers Gocha, sa grand-mère Berta et les souvenirs de son amie Arina.',
+ pl:'Moskiewskie dzieciństwo w domu na pagórku obok Teatru Bolszoj, od jesieni 1957 roku, opowiedziane przez losy Goszy, jego babci Berty i wspomnienia jego przyjaciółki Ariny.',
+ ru:'Московское детство в доме на бугре у Большого театра, начиная с осени 1957 года: история Гоши, его бабушки Берты и воспоминания его подруги Арины.'}},
+{ru:'Гора',y:'2017',u:'https://www.chayka.org/node/8462',deb:1,tr:{en:'The Mountain',fr:'La Montagne',pl:'Góra'},
+ d:{en:'At sunset on Lycabettus Hill above Athens, Mira looks out over the Acropolis and the Aegean, and the legend of Athena’s dropped mountain leads her to reflect on the mountain every traveller seeks in life.',
+ fr:'Au coucher du soleil, sur la colline du Lycabette au-dessus d’Athènes, Mira contemple l’Acropole et la mer Égée ; la légende de la montagne lâchée par Athéna l’amène à songer à celle que chaque voyageur cherche dans sa vie.',
+ pl:'O zachodzie słońca na wzgórzu Likavitos nad Atenami Mira patrzy na Akropol i Morze Egejskie, a legenda o górze upuszczonej przez Atenę skłania ją do refleksji nad górą, której w życiu szuka każdy wędrowiec.',
+ ru:'На закате, на холме Ликавиттос над Афинами, Мира смотрит на Акрополь и Эгейское море, и легенда о горе, выроненной Афиной, наводит её на мысли о горе, которую ищет в жизни каждый путник.'}}];
+
+const solo=[['2011','Blackwell Bookshop, Oxford, United Kingdom'],['2009','Municipal Library Gallery, Kazimierz Dolny, Poland'],['2007','U Frycza Gallery, Kraków, Poland'],['2004','U Frycza Gallery, Kraków, Poland'],['1994','PAAS Gallery, Manhattan, New York, USA'],['1994','Robinson Hall, Rutgers University, New Brunswick, NJ, USA'],['1992','Vega Gallery, Warsaw, Poland'],['1990','Dolna Volta Gallery, Warsaw, Poland'],['1989','Jarosińska Gallery, Warsaw, Poland'],['1988','Pokaz Gallery, Warsaw, Poland'],['1986','“Carrefour de l’Europe”, Manufacture des Tabacs, Nantes, France']];
+const group=[['1996','“Bazar”, Vmeste Gallery, Moscow, Russia'],['1988','“Polish Impressions”, Toruń Gallery, Toruń, Poland'],['1988','41st All-Polish Winter Exhibition, Radom Museum, Radom, Poland'],['1986','“Peinture et dessin”, Galerie Absidial, Nantes, France'],['1986','“Drawings”, Städtisches Museum, Göttingen, Germany'],['1986','“Drawings”, Museum of Szczecin Castle, Szczecin, Poland'],['1986','1st Triennale of Drawing, Kalisz Museum, Kalisz, Poland'],['1986','“Commonplaceness – Metaphor – Metonymy”, Gallery of Pismo Literacko-Artystyczne, Kraków, Poland']];
+const PL={fr:{'United Kingdom':'Royaume-Uni','Poland':'Pologne','Kraków':'Cracovie','New York':'New York','USA':'États-Unis','Warsaw':'Varsovie','Moscow':'Moscou','Russia':'Russie','Germany':'Allemagne'},
+pl:{'United Kingdom':'Wielka Brytania','Poland':'Polska','Oxford':'Oksford','New York':'Nowy Jork','Warsaw':'Warszawa','Moscow':'Moskwa','Russia':'Rosja','Germany':'Niemcy','France':'Francja'},
+ru:{'United Kingdom':'Великобритания','Poland':'Польша','Oxford':'Оксфорд','Kazimierz Dolny':'Казимеж-Дольны','Kraków':'Краков','Manhattan':'Манхэттен','New York':'Нью-Йорк','USA':'США','New Brunswick, NJ':'Нью-Брансуик, Нью-Джерси','Warsaw':'Варшава','Nantes':'Нант','France':'Франция','Moscow':'Москва','Russia':'Россия','Toruń':'Торунь','Radom':'Радом','Göttingen':'Гёттинген','Germany':'Германия','Szczecin':'Щецин','Kalisz':'Калиш'}};
+const PLc=0;const place=(s,l)=>{const m=PL[l];if(!m)return s;const p=s.split(', ');const keep=[];for(let i=p.length-1;i>=0;i--){const two=i>0?p[i-1]+', '+p[i]:null;if(two&&m[two]){keep.unshift(m[two]);i--}else if(m[p[i]]&&i>0){keep.unshift(m[p[i]])}else{keep.unshift(p[i]);if(!m[p[i]]&&!(i>0&&m[p[i-1]]))break}}return [...p.slice(0,p.length-keep.length),...keep].join(', ')};
+
+const dlg=document.getElementById('dlg');
+const show=(src,alt,cap)=>{const im=dlg.querySelector('img');im.src=src;im.alt=alt;dlg.querySelector('p').textContent=cap;dlg.showModal()};
+dlg.onclick=e=>{if(e.target===dlg)dlg.close()};
+let L='en',cur='All';
+const img=w=>`<div class="ph"><img src="${esc(w[0])}" alt="${esc(title(w))}" loading="lazy" decoding="async"></div>`;
+const ORDER=['ink','col','gra','cyc','cov','scu','pho'];let shown=48;
+function drawGal(){
+  const cats=['All',...ORDER.filter(c=>works.some(w=>w[4]===c))];
+  document.getElementById('filt').innerHTML=cats.map(c=>{const n=c==='All'?works.length:works.filter(w=>w[4]===c).length;return `<button type="button" data-c="${esc(c)}" aria-pressed="${c===cur}">${esc(c==='All'?T[L].all:T[L].cat[c][0])} <span style="opacity:.6">${n}</span></button>`}).join('');
+  const list=works.map((w,i)=>[w,i]).filter(([w])=>cur==='All'||w[4]===cur);
+  document.getElementById('gal').innerHTML=list.slice(0,shown).map(([w,i])=>`<figure data-i="${i}" tabindex="0"><div class="frame">${img(w)}</div><figcaption><b>${esc(title(w))}</b>${esc(meta(w))}</figcaption></figure>`).join('');
+  const m=document.getElementById('more');m.hidden=list.length<=shown;m.textContent=T[L].more+' ('+(list.length-shown)+')';
+}
+document.getElementById('filt').onclick=e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.c;shown=48;drawGal()};
+document.getElementById('more').onclick=()=>{shown+=48;drawGal()};
+const gal=document.getElementById('gal');
+const openW=f=>{const w=works[+f.dataset.i];show(w[0],title(w),title(w)+' · '+meta(w))};
+gal.onclick=e=>{const f=e.target.closest('figure');if(f)openW(f)};gal.onkeydown=e=>{if(e.key==='Enter'){const f=e.target.closest('figure');if(f)openW(f)}};
+function drawBooks(){
+  const t=T[L];
+  document.getElementById('pbooks').innerHTML=pbooks.map(b=>`<article class="pb"><div class="covers"><img src="book-${b.img}-front.jpg" alt="${esc(b.ru)} – ${esc(t.front)}" data-cap="${esc(b.ru)} – ${esc(t.front)}"><img src="book-${b.img}-back.jpg" alt="${esc(b.ru)} – ${esc(t.back)}" data-cap="${esc(b.ru)} – ${esc(t.back)}"></div><div><h3 lang="ru">${esc(b.ru)}</h3>${b.tr[L]?`<p class="en">${esc(b.tr[L])}</p>`:''}<p class="meta">${esc(b.meta[L])}</p><blockquote lang="ru"><p>${esc(b.blurb)}</p></blockquote>${b.btr[L]?`<blockquote><p>${b.btr[L]}</p></blockquote>`:''}</div></article>`).join('');
+  document.querySelectorAll('.pb .covers img').forEach(i=>i.onclick=()=>show(i.src,i.alt,i.dataset.cap));
+  document.getElementById('books').innerHTML=chayka.map(c=>`<article class="book"><h3><a href="${esc(c.u)}" lang="ru">${esc(c.ru)}</a>${c.tr[L]?` <span style="color:var(--soft);font-style:italic">[${esc(c.tr[L])}]</span>`:''}</h3><p style="color:var(--acc);margin-bottom:.4em">${esc([c.y,t.chayka+(c.deb?', '+t.debut:'')].join(' · '))}</p><p>${esc(c.d[L])}</p></article>`).join('');
+}
+function drawEx(){const ex=(id,a)=>document.getElementById(id).innerHTML=a.map(([y,s])=>`<li><span class="y">${esc(y)}</span><span>${esc(place(s,L))}</span></li>`).join('');ex('solo',solo);ex('group',group)}
+function setLang(l){
+  if(!T[l])l='en';L=l;const t=T[l];
+  document.documentElement.lang=l;document.title=t.title;
+  document.querySelectorAll('[data-t]').forEach(e=>{const v=t[e.dataset.t];if(typeof v==='string')e.innerHTML=v});
+  document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));
+  document.getElementById('feat').innerHTML=img(works.find(w=>w[0]==='014.jpg')||works[0]);
+  drawGal();drawBooks();drawEx();
+  try{localStorage.setItem('iz-lang',l)}catch(e){}
+  try{const u=new URL(location.href);u.searchParams.set('lang',l);history.replaceState(null,'',u)}catch(e){}
+}
+document.querySelector('.lang').onclick=e=>{const b=e.target.closest('button');if(b)setLang(b.dataset.l)};
+let start='en';
+try{const q=new URL(location.href).searchParams.get('lang');const s=localStorage.getItem('iz-lang');const n=(navigator.language||'en').slice(0,2);start=q||s||(T[n]?n:'en')}catch(e){}
+setLang(start);
+}
+</script>
+</body>
+</html>
